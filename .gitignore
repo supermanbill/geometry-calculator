@@ -1,0 +1,59 @@
+# macOS 系統檔案
+.DS_Store
+.CFUserTextEncoding
+
+# macOS 預設目錄
+Applications/
+Desktop/
+Documents/
+Downloads/
+Library/
+Movies/
+Music/
+Pictures/
+Public/
+
+# Shell 設定與歷史紀錄
+.zshrc
+.zprofile
+.zprofil
+.zsh_history
+.zsh_sessions/
+
+# SSH 金鑰與設定
+.ssh/
+
+# Git 個人設定
+.gitconfig
+
+# AI 工具設定
+.antigravity/
+.claude/
+.claude.json
+.codex/
+.copilot/
+.gemini/
+
+# 編輯器設定
+.vscode/
+
+# Node.js
+.npm/
+.local/
+node_modules/
+
+# 其他專案目錄
+projects/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
